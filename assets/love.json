@@ -1,0 +1,137 @@
+{
+  "format": "octaink",
+  "header": {
+    "version": 3,
+    "mode": "D",
+    "length": 16,
+    "crc32": 3695228698
+  },
+  "glyphs": [
+    {
+      "sectors": [
+        {
+          "inner": {
+            "press": 0,
+            "reach": 0
+          },
+          "outer": {
+            "press": 0,
+            "reach": 0
+          },
+          "modifier": {
+            "negate": false,
+            "certainty": 3,
+            "intensity": 1
+          }
+        },
+        {
+          "inner": {
+            "press": 0,
+            "reach": 0
+          },
+          "outer": {
+            "press": 0,
+            "reach": 0
+          },
+          "modifier": {
+            "negate": false,
+            "certainty": 3,
+            "intensity": 1
+          }
+        },
+        {
+          "inner": {
+            "press": 1,
+            "reach": 0
+          },
+          "outer": {
+            "press": 1,
+            "reach": 0
+          },
+          "modifier": {
+            "negate": false,
+            "certainty": 3,
+            "intensity": 1
+          }
+        },
+        {
+          "inner": {
+            "press": 0,
+            "reach": 0
+          },
+          "outer": {
+            "press": 0,
+            "reach": 0
+          },
+          "modifier": {
+            "negate": false,
+            "certainty": 3,
+            "intensity": 1
+          }
+        },
+        {
+          "inner": {
+            "press": 0,
+            "reach": 0
+          },
+          "outer": {
+            "press": 0,
+            "reach": 0
+          },
+          "modifier": {
+            "negate": false,
+            "certainty": 3,
+            "intensity": 1
+          }
+        },
+        {
+          "inner": {
+            "press": 0,
+            "reach": 0
+          },
+          "outer": {
+            "press": 2,
+            "reach": 0
+          },
+          "modifier": {
+            "negate": false,
+            "certainty": 3,
+            "intensity": 1
+          }
+        },
+        {
+          "inner": {
+            "press": 0,
+            "reach": 0
+          },
+          "outer": {
+            "press": 0,
+            "reach": 0
+          },
+          "modifier": {
+            "negate": false,
+            "certainty": 3,
+            "intensity": 1
+          }
+        },
+        {
+          "inner": {
+            "press": 0,
+            "reach": 0
+          },
+          "outer": {
+            "press": 0,
+            "reach": 6
+          },
+          "modifier": {
+            "negate": false,
+            "certainty": 3,
+            "intensity": 1
+          }
+        }
+      ],
+      "core": "void",
+      "layers": 1
+    }
+  ]
+}
