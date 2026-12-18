@@ -375,3 +375,12 @@ input:is([type="range"], [type="checkbox"]) { accent-color: var(--ink); }
   .mark-row figure { max-width: 195px; }
   .strokes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* 讀音（learn/speak.html、字典） */
+.sound-tables { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin: 1rem 0 1.25rem; }
+.sound-table { border-collapse: collapse; font-size: .95rem; min-width: 11rem; }
+.sound-table caption { text-align: left; font-weight: 700; padding-bottom: .35rem; }
+.sound-table th, .sound-table td { border: 1px solid var(--line); padding: .35rem .6rem; text-align: center; white-space: nowrap; }
+.sound-table th { background: var(--paper-2); font-weight: 700; }
+[lang="x-octaink"] { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; letter-spacing: .04em; }
+.word-sound { color: var(--ink-2); margin: .15rem 0 0; font-size: .9rem; }

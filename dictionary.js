@@ -6,6 +6,14 @@ const list = document.querySelector('#words')
 const count = document.querySelector('#match-count')
 const sides = { outer: '外側', inner: '內側' }
 const filters = ['dimension', 'side', 'terminal']
+// 讀音（learn/speak.html）：方位→子音、筆勢→母音、內側字尾加 n；否定前加 ha
+const consonants = 'ktsrvmdl'
+const vowels = ['', 'a', 'o', 'e', 'i', 'u', 'ai', 'ei']
+const sound = ({ dimension, side, terminal }) => consonants[dimension] + vowels[terminal] + (side === 'inner' ? 'n' : '')
+// 讀的順序就是寫的順序：同一字內照方位順時針，同一角先內側再外側，同一側先壓痕（頓筆、連頓）再延伸
+const writingOrder = parts => [...parts].sort((a, b) =>
+  a.dimension - b.dimension || (a.side === b.side ? 0 : a.side === 'inner' ? -1 : 1) ||
+  (a.terminal <= 2 ? 0 : 1) - (b.terminal <= 2 ? 0 : 1))
 
 for (const [field, values] of [
   ['dimension', dictionary.dimensions],
@@ -31,8 +39,15 @@ const cards = dictionary.entries.map(entry => {
   detail.textContent = [
     dictionary.dimensions[entry.dimension], sides[entry.side], dictionary.gestures[entry.terminal],
   ].join('・')
+  const say = document.createElement('p')
+  say.className = 'word-sound'
+  say.append('唸 ')
+  const syllable = document.createElement('b')
+  syllable.lang = 'x-octaink'
+  syllable.textContent = sound(entry)
+  say.append(syllable)
 
-  item.append(image, name, english, detail)
+  item.append(image, name, english, detail, say)
   return { entry, item }
 })
 list.append(...cards.map(({ item }) => item))
@@ -89,7 +104,12 @@ function phraseCard(entry) {
   const heading = node('h3', entry.word)
   const english = node('p', entry.en, 'phrase-english')
   english.lang = 'en'
-  const reading = node('p', `讀作「${entry.reading}」。`, 'phrase-reading')
+  const ordered = (entry.glyphPartIndices ?? [entry.parts.map((_, index) => index)])
+    .flatMap(indices => writingOrder(indices.map(index => entry.parts[index])))
+  const reading = node('p', `照寫的順序讀作「${ordered.map(part => (part.negate ? '不' : '') + part.term).join('、')}」，唸 `, 'phrase-reading')
+  const syllables = node('b', ordered.map(part => (part.negate ? 'ha ' : '') + sound(part)).join(' '))
+  syllables.lang = 'x-octaink'
+  reading.append(syllables, '。')
   const groups = node('ol', '', 'phrase-groups')
   groups.setAttribute('aria-label', '字形及基本詞')
   const glyphs = entry.glyphs ?? [basicGlyph(entry.parts[0])]
