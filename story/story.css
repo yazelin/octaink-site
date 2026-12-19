@@ -163,3 +163,12 @@ a.zoom:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .zoom-box img { max-width: 100%; max-height: calc(100% - 40px); width: auto; height: auto; object-fit: contain; box-shadow: 0 6px 30px rgba(0, 0, 0, .5); }
 .zoom-box p { margin: 0; color: #e8e2d6; font-size: 14px; letter-spacing: .1em; }
 .cast p.voice { margin-top: 4px; font-size: 13px; color: var(--ink-3); }
+
+/* 歌詞（黑刃：決戰曲、片尾曲）。誰唱的放前面，八相墨文讀音後面補意思 */
+.story .song { margin: 1.6em 0; }
+.story .song-title { margin: 1.2em 0 .6em; }
+.story .lyrics { margin: 1em 0; padding: .8em 1.1em; border-left: 3px solid rgba(22, 21, 19, .22); }
+.story .lyric { margin: .35em 0; line-height: 1.8; }
+.story .lyric .who { display: inline-block; min-width: 3em; margin-right: .6em; font-size: .85em; color: rgba(22, 21, 19, .62); }
+.story .lyric .sung[lang="x-octaink"] { font-style: italic; letter-spacing: .06em; }
+.story .lyric .gloss { display: block; font-size: .85em; color: rgba(22, 21, 19, .62); }
