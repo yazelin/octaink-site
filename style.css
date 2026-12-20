@@ -384,3 +384,12 @@ input:is([type="range"], [type="checkbox"]) { accent-color: var(--ink); }
 .sound-table th { background: var(--paper-2); font-weight: 700; }
 [lang="x-octaink"] { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; letter-spacing: .04em; }
 .word-sound { color: var(--ink-2); margin: .15rem 0 0; font-size: .9rem; }
+
+.world-timeline { margin-top: 26px; }
+.world-timeline .spoiler-note { color: var(--muted); }
+.timeline { list-style: none; padding-left: 0; margin: 18px 0 0; border-left: 2px solid var(--ink-3, #888); }
+.timeline li { position: relative; padding: 0 0 22px 22px; }
+.timeline li::before { content: ""; position: absolute; left: -7px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--ink, #222); }
+.timeline li > b { display: block; font-size: 1.1em; }
+.timeline li p { margin: 6px 0 0; line-height: 1.8; }
+.timeline .tl-work { display: inline-block; margin-left: 6px; padding: 0 8px; font-size: .85em; border: 1px solid var(--ink-3, #888); border-radius: 3px; color: var(--muted); }
