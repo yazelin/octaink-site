@@ -115,6 +115,14 @@ function phraseCard(entry) {
   syllables.lang = 'x-octaink'
   reading.append(syllables, '。')
   if (entry.glyphs?.some(glyph => glyph.core === 'dot')) reading.append('環中央有墨點：這是寫字的人最確定要說的話，墨點不發音，最後一個音唸穩。')
+  // 作品裡實際唱／唸的音節順序與寫的順序不同時，多一行
+  if (entry.sung && normalize(entry.sung) !== normalize(pronounce(entry))) {
+    const sung = node('p', '', 'phrase-reading')
+    const said = node('b', entry.sung)
+    said.lang = 'x-octaink'
+    sung.append(entry.source?.title === '《墨律 RaRein》' ? '作品裡唸作 ' : '歌裡唱作 ', said, '。')
+    item.append(heading, english, reading, sung)
+  } else item.append(heading, english, reading)
   const groups = node('ol', '', 'phrase-groups')
   groups.setAttribute('aria-label', '字形及基本詞')
   const glyphs = entry.glyphs ?? [basicGlyph(entry.parts[0])]
@@ -139,14 +147,14 @@ function phraseCard(entry) {
     groups.append(group)
   })
 
-  item.append(heading, english, reading, groups, node('p', entry.note, 'phrase-note'))
+  item.append(groups, node('p', entry.note, 'phrase-note'))
   if (entry.source) {
     const source = node('p', `出處：${entry.source.author}`, 'phrase-source')
     const link = node('a', entry.source.title)
     link.href = entry.source.url
     link.target = '_blank'
     link.rel = 'noopener'
-    source.append(' ', link, '（Larch 上可以玩）')
+    source.append(' ', link, entry.source.suffix ?? '（Larch 上可以玩）')
     item.append(source)
   }
   return item
@@ -165,10 +173,11 @@ async function setupLookup() {
     parts: [{ ...entry, term: entry.term['zh-TW'] }],
     note: '這個位置留白，讀字時略過。',
   })
-  const searchable = [...basics, ...phrasebook.entries.filter(entry => entry.type === 'compose')]
+  const searchable = [...basics, ...phrasebook.entries.filter(entry => ['compose', 'work'].includes(entry.type))]
     .map(entry => {
       const said = normalize(pronounce(entry))
-      return { entry, names: [normalize(entry.word), normalize(entry.en), said, said.replace(/ /g, '')] }
+      const sung = normalize(entry.sung ?? '')
+      return { entry, names: [normalize(entry.word), normalize(entry.en), said, said.replace(/ /g, ''), ...(sung ? [sung, sung.replace(/ /g, '')] : [])] }
     })
   const rejected = new Map(phrasebook.rejected.map(({ word, reason }) => [normalize(word), reason]))
   for (const name of phrasebook.categories) category.add(new Option(name, name))
