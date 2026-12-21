@@ -281,6 +281,7 @@ input:is([type="range"], [type="checkbox"]) { accent-color: var(--ink); }
 .phrase-parts li + li { margin-top: 5px; }
 .phrase-parts span { display: block; color: var(--muted); }
 .phrase-note { border-top: 1px solid var(--line); padding-top: 10px; font-size: 14px; }
+.phrase-source { color: var(--muted); font-size: 14px; margin-top: 4px; }
 #basic-words { margin-top: 32px; }
 #basic-title { margin-bottom: 10px; }
 .match-count { color: var(--muted); font-size: 14px; margin-block: 16px 9px; }

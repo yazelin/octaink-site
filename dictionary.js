@@ -99,15 +99,19 @@ const drawings = new IntersectionObserver(entries => {
   }
 }, { rootMargin: '160px' })
 
+// 查詞卡上顯示的讀音，也拿來比對搜尋框輸入的唸法（例如 san sa mo lai）
+const orderedParts = entry => (entry.glyphPartIndices ?? [entry.parts.map((_, index) => index)])
+  .flatMap(indices => writingOrder(indices.map(index => entry.parts[index])))
+const pronounce = entry => orderedParts(entry).map(part => (part.negate ? 'ha ' : '') + sound(part)).join(' ')
+
 function phraseCard(entry) {
   const item = node('li', '', 'phrase-card')
   const heading = node('h3', entry.word)
   const english = node('p', entry.en, 'phrase-english')
   english.lang = 'en'
-  const ordered = (entry.glyphPartIndices ?? [entry.parts.map((_, index) => index)])
-    .flatMap(indices => writingOrder(indices.map(index => entry.parts[index])))
+  const ordered = orderedParts(entry)
   const reading = node('p', `照寫的順序讀作「${ordered.map(part => (part.negate ? '不' : '') + part.term).join('、')}」，唸 `, 'phrase-reading')
-  const syllables = node('b', ordered.map(part => (part.negate ? 'ha ' : '') + sound(part)).join(' '))
+  const syllables = node('b', pronounce(entry))
   syllables.lang = 'x-octaink'
   reading.append(syllables, '。')
   const groups = node('ol', '', 'phrase-groups')
@@ -135,6 +139,15 @@ function phraseCard(entry) {
   })
 
   item.append(heading, english, reading, groups, node('p', entry.note, 'phrase-note'))
+  if (entry.source) {
+    const source = node('p', `出處：${entry.source.author}`, 'phrase-source')
+    const link = node('a', entry.source.title)
+    link.href = entry.source.url
+    link.target = '_blank'
+    link.rel = 'noopener'
+    source.append(' ', link, '（Larch 上可以玩）')
+    item.append(source)
+  }
   return item
 }
 
@@ -152,7 +165,10 @@ async function setupLookup() {
     note: '這個位置留白，讀字時略過。',
   })
   const searchable = [...basics, ...phrasebook.entries.filter(entry => entry.type === 'compose')]
-    .map(entry => ({ entry, names: [normalize(entry.word), normalize(entry.en)] }))
+    .map(entry => {
+      const said = normalize(pronounce(entry))
+      return { entry, names: [normalize(entry.word), normalize(entry.en), said, said.replace(/ /g, '')] }
+    })
   const rejected = new Map(phrasebook.rejected.map(({ word, reason }) => [normalize(word), reason]))
   for (const name of phrasebook.categories) category.add(new Option(name, name))
 

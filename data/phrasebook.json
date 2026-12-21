@@ -84822,6 +84822,623 @@
           1
         ]
       ]
+    },
+    {
+      "word": "此處可以棲身",
+      "en": "I can take shelter here",
+      "category": "故事裡常用",
+      "type": "compose",
+      "parts": [
+        {
+          "dimension": 0,
+          "side": "outer",
+          "terminal": 1,
+          "term": "此刻"
+        },
+        {
+          "dimension": 1,
+          "side": "inner",
+          "terminal": 6,
+          "term": "原地"
+        },
+        {
+          "dimension": 2,
+          "side": "outer",
+          "terminal": 1,
+          "term": "我"
+        },
+        {
+          "dimension": 5,
+          "side": "inner",
+          "terminal": 1,
+          "term": "安定"
+        },
+        {
+          "dimension": 6,
+          "side": "inner",
+          "terminal": 5,
+          "term": "避風"
+        }
+      ],
+      "reading": "此刻、原地、我、安定、避風",
+      "note": "此刻在這裡，我安定下來避風，可以暫時棲身。憺憂律的作品《我還在找我的家》用過這句，下一句是「卻非吾之歸所」。",
+      "source": {
+        "title": "《我還在找我的家》",
+        "author": "憺憂律",
+        "url": "https://larch.ink/play/market/saybrm260520/still-looking-for-home"
+      },
+      "glyph": {
+        "sectors": [
+          {
+            "inner": {
+              "press": 0,
+              "reach": 0
+            },
+            "outer": {
+              "press": 1,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          },
+          {
+            "inner": {
+              "press": 0,
+              "reach": 6
+            },
+            "outer": {
+              "press": 0,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          },
+          {
+            "inner": {
+              "press": 0,
+              "reach": 0
+            },
+            "outer": {
+              "press": 1,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          },
+          {
+            "inner": {
+              "press": 0,
+              "reach": 0
+            },
+            "outer": {
+              "press": 0,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          },
+          {
+            "inner": {
+              "press": 0,
+              "reach": 0
+            },
+            "outer": {
+              "press": 0,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          },
+          {
+            "inner": {
+              "press": 1,
+              "reach": 0
+            },
+            "outer": {
+              "press": 0,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          },
+          {
+            "inner": {
+              "press": 0,
+              "reach": 5
+            },
+            "outer": {
+              "press": 0,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          },
+          {
+            "inner": {
+              "press": 0,
+              "reach": 0
+            },
+            "outer": {
+              "press": 0,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          }
+        ],
+        "core": "void",
+        "layers": 1
+      },
+      "glyphs": [
+        {
+          "sectors": [
+            {
+              "inner": {
+                "press": 0,
+                "reach": 0
+              },
+              "outer": {
+                "press": 1,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            },
+            {
+              "inner": {
+                "press": 0,
+                "reach": 6
+              },
+              "outer": {
+                "press": 0,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            },
+            {
+              "inner": {
+                "press": 0,
+                "reach": 0
+              },
+              "outer": {
+                "press": 1,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            },
+            {
+              "inner": {
+                "press": 0,
+                "reach": 0
+              },
+              "outer": {
+                "press": 0,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            },
+            {
+              "inner": {
+                "press": 0,
+                "reach": 0
+              },
+              "outer": {
+                "press": 0,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            },
+            {
+              "inner": {
+                "press": 1,
+                "reach": 0
+              },
+              "outer": {
+                "press": 0,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            },
+            {
+              "inner": {
+                "press": 0,
+                "reach": 5
+              },
+              "outer": {
+                "press": 0,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            },
+            {
+              "inner": {
+                "press": 0,
+                "reach": 0
+              },
+              "outer": {
+                "press": 0,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            }
+          ],
+          "core": "void",
+          "layers": 1
+        }
+      ],
+      "glyphPartIndices": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "word": "卻非吾之歸所",
+      "en": "Yet this is not my home",
+      "category": "故事裡常用",
+      "type": "compose",
+      "parts": [
+        {
+          "dimension": 0,
+          "side": "outer",
+          "terminal": 1,
+          "term": "此刻"
+        },
+        {
+          "dimension": 1,
+          "side": "inner",
+          "terminal": 6,
+          "term": "原地"
+        },
+        {
+          "dimension": 2,
+          "side": "outer",
+          "terminal": 1,
+          "term": "我"
+        },
+        {
+          "dimension": 3,
+          "side": "inner",
+          "terminal": 5,
+          "term": "港灣",
+          "negate": true
+        },
+        {
+          "dimension": 6,
+          "side": "outer",
+          "terminal": 7,
+          "term": "提醒"
+        }
+      ],
+      "reading": "此刻、原地、我、不港灣、提醒",
+      "note": "提醒自己：此刻所在的這裡，不是我的港灣。憺憂律的作品《我還在找我的家》用過這句，上一句是「此處可以棲身」。",
+      "source": {
+        "title": "《我還在找我的家》",
+        "author": "憺憂律",
+        "url": "https://larch.ink/play/market/saybrm260520/still-looking-for-home"
+      },
+      "glyph": {
+        "sectors": [
+          {
+            "inner": {
+              "press": 0,
+              "reach": 0
+            },
+            "outer": {
+              "press": 1,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          },
+          {
+            "inner": {
+              "press": 0,
+              "reach": 6
+            },
+            "outer": {
+              "press": 0,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          },
+          {
+            "inner": {
+              "press": 0,
+              "reach": 0
+            },
+            "outer": {
+              "press": 1,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          },
+          {
+            "inner": {
+              "press": 0,
+              "reach": 5
+            },
+            "outer": {
+              "press": 0,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": true,
+              "certainty": 3,
+              "intensity": 1
+            }
+          },
+          {
+            "inner": {
+              "press": 0,
+              "reach": 0
+            },
+            "outer": {
+              "press": 0,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          },
+          {
+            "inner": {
+              "press": 0,
+              "reach": 0
+            },
+            "outer": {
+              "press": 0,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          },
+          {
+            "inner": {
+              "press": 0,
+              "reach": 0
+            },
+            "outer": {
+              "press": 0,
+              "reach": 7
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          },
+          {
+            "inner": {
+              "press": 0,
+              "reach": 0
+            },
+            "outer": {
+              "press": 0,
+              "reach": 0
+            },
+            "modifier": {
+              "negate": false,
+              "certainty": 3,
+              "intensity": 1
+            }
+          }
+        ],
+        "core": "void",
+        "layers": 1
+      },
+      "glyphs": [
+        {
+          "sectors": [
+            {
+              "inner": {
+                "press": 0,
+                "reach": 0
+              },
+              "outer": {
+                "press": 1,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            },
+            {
+              "inner": {
+                "press": 0,
+                "reach": 6
+              },
+              "outer": {
+                "press": 0,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            },
+            {
+              "inner": {
+                "press": 0,
+                "reach": 0
+              },
+              "outer": {
+                "press": 1,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            },
+            {
+              "inner": {
+                "press": 0,
+                "reach": 5
+              },
+              "outer": {
+                "press": 0,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": true,
+                "certainty": 3,
+                "intensity": 1
+              }
+            },
+            {
+              "inner": {
+                "press": 0,
+                "reach": 0
+              },
+              "outer": {
+                "press": 0,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            },
+            {
+              "inner": {
+                "press": 0,
+                "reach": 0
+              },
+              "outer": {
+                "press": 0,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            },
+            {
+              "inner": {
+                "press": 0,
+                "reach": 0
+              },
+              "outer": {
+                "press": 0,
+                "reach": 7
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            },
+            {
+              "inner": {
+                "press": 0,
+                "reach": 0
+              },
+              "outer": {
+                "press": 0,
+                "reach": 0
+              },
+              "modifier": {
+                "negate": false,
+                "certainty": 3,
+                "intensity": 1
+              }
+            }
+          ],
+          "core": "void",
+          "layers": 1
+        }
+      ],
+      "glyphPartIndices": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
     }
   ],
   "rejected": [
