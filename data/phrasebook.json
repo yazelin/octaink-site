@@ -84990,7 +84990,7 @@
             }
           }
         ],
-        "core": "void",
+        "core": "dot",
         "layers": 1
       },
       "glyphs": [
@@ -85117,7 +85117,7 @@
               }
             }
           ],
-          "core": "void",
+          "core": "dot",
           "layers": 1
         }
       ],
@@ -85299,7 +85299,7 @@
             }
           }
         ],
-        "core": "void",
+        "core": "dot",
         "layers": 1
       },
       "glyphs": [
@@ -85426,7 +85426,7 @@
               }
             }
           ],
-          "core": "void",
+          "core": "dot",
           "layers": 1
         }
       ],

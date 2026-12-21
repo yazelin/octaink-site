@@ -114,6 +114,7 @@ function phraseCard(entry) {
   const syllables = node('b', pronounce(entry))
   syllables.lang = 'x-octaink'
   reading.append(syllables, '。')
+  if (entry.glyphs?.some(glyph => glyph.core === 'dot')) reading.append('環中央有墨點：這是寫字的人最確定要說的話，墨點不發音，最後一個音唸穩。')
   const groups = node('ol', '', 'phrase-groups')
   groups.setAttribute('aria-label', '字形及基本詞')
   const glyphs = entry.glyphs ?? [basicGlyph(entry.parts[0])]
